@@ -24,3 +24,19 @@ Provide comprehensive audit and data integrity reports to identify financial dat
 
 ### Status
 Draft
+
+## Relationships
+
+**Parent:** _none (root requirement)_
+
+**Children:** `ksf_FA_Rep_Audit/ProjectDcs/UC-AUDIT-001-audit-and-data-integrity-reporting.md`
+
+**Related:** _none_
+
+**Tests:** `ksf_FA_Rep_Audit/ProjectDcs/UAT-AUDIT-001-generate-audit-reports.md`, `ksf_FA_Rep_Audit/ProjectDcs/UAT-AUDIT-002-detect-balance-and-mismatch-exceptions.md`, `ksf_FA_Rep_Audit/ProjectDcs/UAT-AUDIT-003-detect-contaminated-and-orphaned-transactions.md`
+
+## Traceability
+
+**Use Case:** `ksf_FA_Rep_Audit/ProjectDcs/UC-AUDIT-001-audit-and-data-integrity-reporting.md`
+
+**Functional Requirements:** `FR-AUDIT-001-001`, `FR-AUDIT-001-002`, `FR-AUDIT-001-003`, `FR-AUDIT-001-004` (see `ksf_FA_Rep_Audit/ProjectDcs/FR-AUDIT-001.md`)
